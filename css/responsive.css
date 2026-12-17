@@ -1,0 +1,28 @@
+/* Responsive rules: tablets and phones */
+@media (max-width:1000px){
+  .skills{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav-menu{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--ivory);border-bottom:1px solid rgba(37,37,34,.15);padding:.5rem 1.25rem 1.5rem;display:none}
+  .nav-menu.open{display:flex}
+  .nav-menu li a:not(.btn){display:block;padding:.9rem 0}
+  .nav-cta{margin-top:.8rem;text-align:center}
+  /* Hero: portrait stays visible, shown first on small screens */
+  .hero-grid{grid-template-columns:1fr}
+  .hero-photo{order:-1;justify-self:center;width:min(78%,340px);margin-bottom:1.5rem}
+  .hero-photo::before{inset:14px -14px -14px 14px}
+}
+@media (max-width:560px){
+  body{font-size:1rem}
+  .skills{grid-template-columns:1fr}
+  .skill.big{grid-column:auto}
+  .facts,.foot-grid{grid-template-columns:1fr}
+  .actions .btn{flex:1 1 100%;text-align:center}
+  .btn-link{margin-left:0}
+  .projects{columns:1}
+  .v-info{padding:1.2rem}
+  .timeline{padding-left:1.4rem}.tl::before{left:calc(-1.4rem - 6px)}
+}
